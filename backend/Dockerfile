@@ -12,4 +12,4 @@ RUN uv sync --frozen
 
 # Run the application.
 # Note: We use `uv run` to ensure the command runs within the environment.
-CMD ["uv", "run", "fastapi", "dev", "main.py", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uv", "run", "fastapi", "dev", "src/main.py", "--host", "0.0.0.0", "--port", "8000"]
