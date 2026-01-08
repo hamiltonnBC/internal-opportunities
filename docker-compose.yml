@@ -29,6 +29,7 @@ services:
     volumes:
       # Mount the code for hot reloading
       - ./backend:/app
+      - /app/.venv
 
   # frontend:
   #   build:
