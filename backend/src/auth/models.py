@@ -14,4 +14,5 @@ class User(Base):
     updated_at = Column(
         DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
     )
+    is_superuser = Column(Boolean, default=False)
     # major = Column(String, nullable=True)

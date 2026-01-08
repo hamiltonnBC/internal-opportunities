@@ -1,6 +1,6 @@
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
 from sqlalchemy.orm import sessionmaker, declarative_base
-from config import settings
+from src.config import settings
 
 # Ensuring we use the async driver
 # Docker compose usually passes 'postgresql://' but SQLAlchemy with asyncpg needs 'postgresql+asyncpg://'
